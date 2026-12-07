@@ -1,6 +1,6 @@
 ---
 name: pine-script
-description: "Lewis's TradingView Pine script workflow. Strategy ideation → Pine code → on-chart preview, end-to-end."
+description: "Lewis's Pine Script workflow. Strategy ideation → Pine code → on-chart preview, end-to-end."
 ---
 
 # Pine Script Skill
@@ -115,7 +115,7 @@ Convert faithfully — do not add new indicators or conditions beyond what was d
 
 ## Mode #4 — Alert Builder
 
-Add TradingView alerts to an existing script so the user gets notified when conditions fire.
+Add TradingView alerts to an existing script so the user gets a notification to read when conditions fire.
 
 Ask for: the script (paste it), what condition should trigger a long alert, what condition should trigger a short alert, and whether they want alerts on entry only or also on exit.
 
@@ -123,7 +123,6 @@ Implement:
 - `alertcondition()` for each alert type with a descriptive message
 - Dynamic alert messages using string concatenation (include the asset, price, and signal type)
 - Proper use of `barstate.isconfirmed` to avoid alerts on unconfirmed bars (prevents false alerts on unclosed candles)
-- Webhook-compatible JSON format in the alert message if the user wants to connect to a bot or automation
 
 Explain: how to create the alert in TradingView (right-click chart → Add Alert → select the condition), recommended alert frequency settings, and how to test that alerts fire correctly.
 
